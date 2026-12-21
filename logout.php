@@ -1,0 +1,9 @@
+<?php
+session_start();
+$_SESSION['patient_login']='';
+$_SESSION['patient_id']='';
+$_SESSION['patient_name']='';
+session_destroy();
+header('location:index.php');
+exit;
+?>
